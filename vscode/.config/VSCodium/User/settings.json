@@ -1,0 +1,91 @@
+{
+    // Workbench and window
+    "workbench.sideBar.location": "right",
+    "workbench.editor.labelFormat": "short",
+    "workbench.layoutControl.enabled": false,
+    "workbench.enableExperiments": false,
+    "workbench.settings.enableNaturalLanguageSearch": false,
+    "workbench.tree.indent": 12,
+    "workbench.tree.renderIndentGuides": "none",
+    "window.commandCenter": false,
+    // Editor
+    "editor.fontFamily": "JetBrains Mono",
+    "editor.fontLigatures": true,
+    "editor.minimap.enabled": false,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "expand",
+    "editor.renderLineHighlight": "gutter",
+    "editor.scrollbar.vertical": "hidden",
+    "editor.scrollbar.horizontal": "hidden",
+    "editor.formatOnSave": true,
+    "editor.formatOnPaste": true,
+    "editor.suggest.preview": true,
+    "editor.inlineSuggest.enabled": true,
+    "editor.suggestSelection": "first",
+    "editor.tabCompletion": "on",
+    "editor.stickyScroll.enabled": true,
+    // Explorer and breadcrumbs
+    "explorer.compactFolders": false,
+    "explorer.confirmDelete": false,
+    "breadcrumbs.enabled": false,
+    // Appearance
+    "workbench.colorTheme": "Min Dark",
+    "workbench.iconTheme": "symbols",
+    // Files
+    "files.autoSave": "afterDelay",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.exclude": {
+        "**/.git": false
+    },
+    // Terminal
+    "terminal.external.linuxExec": "kitty",
+    // Updates and privacy
+    "update.showReleaseNotes": false,
+    "telemetry.telemetryLevel": "off",
+    // Apply to all profiles
+    "workbench.settings.applyToAllProfiles": [
+        // Workbench and window
+        "workbench.sideBar.location",
+        "workbench.editor.labelFormat",
+        "workbench.layoutControl.enabled",
+        "workbench.enableExperiments",
+        "workbench.settings.enableNaturalLanguageSearch",
+        "workbench.tree.indent",
+        "workbench.tree.renderIndentGuides",
+        "window.commandCenter",
+        // Editor
+        "editor.fontFamily",
+        "editor.fontLigatures",
+        "editor.minimap.enabled",
+        "editor.cursorSmoothCaretAnimation",
+        "editor.cursorBlinking",
+        "editor.renderLineHighlight",
+        "editor.scrollbar.vertical",
+        "editor.scrollbar.horizontal",
+        "editor.formatOnSave",
+        "editor.formatOnPaste",
+        "editor.suggest.preview",
+        "editor.inlineSuggest.enabled",
+        "editor.suggestSelection",
+        "editor.tabCompletion",
+        "editor.stickyScroll.enabled",
+        // Explorer and breadcrumbs
+        "explorer.compactFolders",
+        "explorer.confirmDelete",
+        "breadcrumbs.enabled",
+        // Appearance
+        "workbench.colorTheme",
+        "workbench.iconTheme",
+        // Files
+        "files.autoSave",
+        "files.trimTrailingWhitespace",
+        "files.insertFinalNewline",
+        "files.exclude",
+        // Terminal
+        "terminal.external.linuxExec",
+        // Updates and privacy
+        "update.showReleaseNotes",
+        "telemetry.telemetryLevel"
+    ]
+}
