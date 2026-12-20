@@ -6,9 +6,6 @@
 FITA_C_USER='#f3dcc0'
 FITA_C_DIR='#8ca6c4'
 FITA_C_SYMBOL='#ff1e2e'
-FITA_C_TEXT='#f0ece4'
-FITA_C_MUTED='#7d8290'
-FITA_C_DIM='#a3a8b3'
 
 # fzf colors. Same palette, fzf syntax.
 if command -v fd >/dev/null; then
